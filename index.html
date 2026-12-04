@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mathe-Spiele</title>
+  <title>Lernspiele</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&display=swap" rel="stylesheet">
@@ -173,6 +173,23 @@
     .game-card:hover .card-btn { filter: brightness(1.1); }
     .game-card:active .card-btn { transform: translateY(4px); box-shadow: none !important; }
 
+    /* ── BÖLÜM BAŞLIKLARI ── */
+    .section-title {
+      max-width: 900px;
+      margin: 0 auto clamp(1rem, 2.5vh, 1.6rem);
+      padding: 0 clamp(1.2rem, 4vw, 3rem);
+      font-size: clamp(1.5rem, 3vw, 2.2rem); font-weight: 600;
+      color: rgba(255,255,255,0.85); letter-spacing: 1px;
+    }
+
+    /* ── MAVİ KART (BlitzLeser) ── */
+    .game-card.blue { border-color: rgba(92,170,255,.35); }
+    .game-card.blue::before { background: radial-gradient(ellipse at 30% 20%, rgba(92,170,255,.18) 0%, transparent 70%); }
+    .game-card.blue:hover { box-shadow: 0 16px 48px rgba(92,170,255,.28); border-color: rgba(92,170,255,.7); }
+    .game-card.blue .card-title { color: #b8dcff; }
+    .game-card.blue .tag { border-color: rgba(92,170,255,.5); color: #b8dcff; background: rgba(92,170,255,.12); }
+    .game-card.blue .card-btn { background: #4d9cff; color: #fff; box-shadow: 0 6px 0 #2a64b8; }
+
     /* ── FOOTER ── */
     footer {
       text-align: center;
@@ -192,9 +209,11 @@
 <div class="page">
 
   <header>
-    <h1>Mathe-Spiele</h1>
+    <h1>Lernspiele</h1>
     <p class="subtitle">Interaktive Lernspiele für die Grundschule</p>
   </header>
+
+  <h2 class="section-title">🔢 Mathe-Spiele</h2>
 
   <main class="games">
 
@@ -246,7 +265,7 @@
       <span class="card-btn">&#x1F680; Spielen &#x2192;</span>
     </a>
 
-    <!-- Stern-Jagd -->
+    <!-- Stern-Jagd (Mathe) -->
     <a class="game-card purple" href="stern-jagd.html">
       <div class="card-icon">🦁🐯🐸🦊</div>
       <div class="card-title">Stern-Jagd</div>
@@ -264,7 +283,29 @@
 
   </main>
 
-  <footer>Grundschule · NRW · Interaktive Mathe-Übungen</footer>
+  <h2 class="section-title">📖 Lese-Spiele</h2>
+
+  <section class="games">
+
+    <!-- BlitzLeser -->
+    <a class="game-card blue" href="blitzleser.html">
+      <div class="card-icon">📚🦊⚡</div>
+      <div class="card-title">BlitzLeser</div>
+      <p class="card-desc">
+        Sechs Lesespiele: Silben und Wörter blitzschnell lesen, Bilder finden,
+        Geschichten verstehen – und im Duell gegeneinander antreten!
+      </p>
+      <div class="card-tags">
+        <span class="tag">1–2 Spieler</span>
+        <span class="tag">Silben · Wörter · Sätze</span>
+        <span class="tag">6 Spiele</span>
+      </div>
+      <span class="card-btn">⚡ Spielen →</span>
+    </a>
+
+  </section>
+
+  <footer>Grundschule · NRW · Interaktive Lernspiele</footer>
 
 </div>
 </body>
